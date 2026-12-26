@@ -1,0 +1,5 @@
+# Applies to this folder only. The Anthropic SDK needs Rust 1.94.1 or later.
+[toolchain]
+channel = "1.101.0"
+profile = "minimal"
+components = ["clippy", "rustfmt"]
